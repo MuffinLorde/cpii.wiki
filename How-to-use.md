@@ -15,3 +15,15 @@ cpii create
 ``
 cpii run
 ``
+
+> [!NOTE]
+> Currently working on a website to download the program from, for now here's how you compile it: </br>
+> 1. Install python (If not installed yet)
+> 2. Install PyInstaller:  
+
+``
+pip install pyinstaller
+``
+> 3. Run this command:
+
+```pyinstaller cpii.py --onefile```
