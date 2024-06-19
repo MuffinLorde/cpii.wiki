@@ -1,4 +1,4 @@
-UNIMAKE (Universal Maker), formally known as (Compile Prompt Initialiser), is a tool to run files using a short command rather than multiple long commands used for all programming languages. I made it because I was too lazy to keep retyping all those damn c files and Python files but also too lazy to research if there was another option so I made my own tool. Fun fact, this was originally made in Python and it absolutely sucked, just look at the v1 file to see, so I remade it in c since I started getting interested in c, no I will not make it Rust.
+UNIMAKE (Universal Maker), formally known as (Compile Prompt Initialiser), is a tool to run files using a short command rather than multiple long commands used for all programming languages. I made it because I was too lazy to keep retyping all those damn commands to compile/run but also too lazy to research if there was another option so I made my own tool. Fun fact, this was originally made in Python and it absolutely sucked, just look at the v1 file to see, so I remade it in c since I started getting interested in c, no I will not make it Rust.
 
 > [!NOTE]
 > I know the code sucks but it works
